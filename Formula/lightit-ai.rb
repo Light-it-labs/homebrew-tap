@@ -2,8 +2,8 @@ class LightitAi < Formula
   desc "Light-it AI Stack installer (TUI)"
   homepage "https://ai.lightitlabs.com"
   url "https://ai.lightitlabs.com/lightit-ai.phar"
-  version "2.3.4"
-  sha256 "410b0a1b7511a638548e5ffda6f37da34e5b458d25c6589685478df417520b25"
+  version "2.4.0"
+  sha256 "e6925a5b762c5f0bfb9723d4ecaf9ce6da5a2617cc9e8bda3819764ffbef8932"
   depends_on "php"
 
   def install
